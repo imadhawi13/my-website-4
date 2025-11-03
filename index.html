@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROWD Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="container glass">
+
+    <h1 class="title">ROWD Portal</h1>
+
+    <div id="login-section" class="panel">
+      <h2>Enter your name and password</h2>
+      <input type="text" id="loginName" placeholder="Name" />
+      <input type="password" id="loginPassword" placeholder="Password" />
+      <button id="loginBtn">Login</button>
+      <p id="loginMessage"></p>
+    </div>
+
+    <div id="admin-section" class="panel hidden">
+      <h2>Admin Panel</h2>
+      <button id="addEmpBtn">Add Employee</button>
+      <div id="addEmpForm" class="hidden">
+        <input type="text" id="empName" placeholder="Employee Name" />
+        <input type="password" id="empPass" placeholder="Password" />
+        <button id="saveEmp">Save Employee</button>
+      </div>
+
+      <h3>Employees:</h3>
+      <ul id="empList"></ul>
+
+      <h3>Settings</h3>
+      <button id="toggleTheme">Toggle Theme</button>
+    </div>
+
+    <div id="employee-section" class="panel hidden">
+      <h2 id="welcomeText"></h2>
+      <div class="tabs">
+        <button data-tab="schedule">Schedule</button>
+        <button data-tab="events">Events</button>
+        <button data-tab="report">Report</button>
+      </div>
+      <div id="schedule" class="tab-content">No schedule yet.</div>
+      <div id="events" class="tab-content hidden">No events yet.</div>
+      <div id="report" class="tab-content hidden">
+        <textarea id="reportText" placeholder="Write your report here..."></textarea>
+        <button id="sendReport">Send Report</button>
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
